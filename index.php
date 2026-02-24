@@ -680,10 +680,10 @@ body {
                     
                     <p style='color: var(--steel-gray); line-height: 1.8;'><?php echo $detail?></p>
                     
-                    <a href="#" class="btn-outline-eng mt-3" style="font-size: 0.8rem; padding: 8px 20px;">View Engineering Specs</a>
+                    <a href="#" class="btn-outline-eng mt-3" style="font-size: 0.8rem; padding: 8px 20px;">View Engineering Specifications</a>
                 </div>
             </div>
-            <?php
+       01     <?php
                 $i++;
             }
             ?>
